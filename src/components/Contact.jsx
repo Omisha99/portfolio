@@ -64,7 +64,8 @@ export default function Contact() {
               <FaGithub />
             </a>
             <a
-              href="https://drive.google.com/file/d/1OLzuxHuMGDQI-GSjZzFP5DHu0Gz2DHAG/view?usp=sharing"
+              // href="https://drive.google.com/file/d/1OLzuxHuMGDQI-GSjZzFP5DHu0Gz2DHAG/view?usp=sharing"
+              href="https://drive.google.com/file/d/1kFI5Glr9WvWHRXv8aVGev_D5cE6oSxLi/view?usp=sharing"
               target="_blank"
               rel="noopener noreferrer"
               aria-label="Resume"

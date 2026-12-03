@@ -40,7 +40,7 @@ export default function DigitalBusinessCard() {
         <p className="digital-card-summary">
           {/* Building applied AI systems across LLM workflows, agentic systems,
           computer vision, generative AI, voice interfaces and production ML. */}
-          AI Systems • LLMs • Computer Vision • Generative AI
+          AI Production Systems • LLMs • Computer Vision • Generative AI
         </p>
 
         {/* <div className="digital-card-tags" aria-label="Focus areas">
@@ -84,7 +84,8 @@ export default function DigitalBusinessCard() {
                 <FaGithub />
             </a>
             <a
-                href="https://drive.google.com/file/d/1OLzuxHuMGDQI-GSjZzFP5DHu0Gz2DHAG/view?usp=sharing"
+                // href="https://drive.google.com/file/d/1OLzuxHuMGDQI-GSjZzFP5DHu0Gz2DHAG/view?usp=sharing"
+                href="https://drive.google.com/file/d/1kFI5Glr9WvWHRXv8aVGev_D5cE6oSxLi/view?usp=sharing"
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="Resume"
