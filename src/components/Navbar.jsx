@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react';
 import { FaMoon, FaSun , FaFileDownload} from 'react-icons/fa';
 import '../App.css';
 import ThemeToggle from './ThemeToggle';
+import { Link } from 'react-router';
 
 // const navItems = [
 //   { href: '#about', label: 'About' },
@@ -15,6 +16,11 @@ const navItems = [
   { id: 'about', label: 'About' },
   { id: 'experience', label: 'Experience' },
   { id: 'projects', label: 'Projects' },
+  {
+    id: 'pub',
+    label: 'Publications',
+    route: '/projects/plant-viability-cv-system'
+  },
   { id: 'skills', label: 'Skills' },
   { id: 'contact', label: 'Contact' },
 ];
@@ -76,31 +82,38 @@ export default function Navbar({ theme, toggleTheme }) {
 
       <div className="nav-right">
         <ul className="nav-links">
-          {/* {navItems.map((item) => {
-            const id = item.href.replace('#', '');
-            return (
-              <li key={item.href}>
-                <a className={activeId === id ? 'nav-link active' : 'nav-link'} href={item.href}>
-                  {item.label}
-                </a>
-              </li>
-            );
-          })} */}
           {navItems.map((item) => (
-                <li key={item.id}>
-                  <button
-                    type="button"
-                    className={activeId === item.id ? 'nav-link nav-button active' : 'nav-link nav-button'}
-                    onClick={() => scrollToSection(item.id)}
-                  >
-                    {item.label}
-                  </button>
-                </li>
-              ))}
+            <li key={item.id}>
+              {item.route ? (
+                <Link
+                  to={item.route}
+                  className="nav-link"
+                  state={{
+                    backTo: '/',
+                    backLabel: 'Back to Portfolio',
+                    backState: { scrollTo: 'projects' }
+                  }}
+                >
+                  {item.label}
+                </Link>
+              ) : (
+                <button
+                  type="button"
+                  className={`nav-link nav-button ${
+                    activeId === item.id ? 'active' : ''
+                  }`}
+                  onClick={() => scrollToSection(item.id)}
+                >
+                  {item.label}
+                </button>
+              )}
+            </li>
+          ))}
         </ul>
          <a
             className="nav-resume"
-            href="https://drive.google.com/file/d/1OLzuxHuMGDQI-GSjZzFP5DHu0Gz2DHAG/view?usp=sharing"
+            // href="https://drive.google.com/file/d/1OLzuxHuMGDQI-GSjZzFP5DHu0Gz2DHAG/view?usp=sharing"
+            href="https://drive.google.com/file/d/1kFI5Glr9WvWHRXv8aVGev_D5cE6oSxLi/view?usp=sharing"
             target="_blank"
             rel="noreferrer"
             aria-label="Resume"

@@ -62,9 +62,9 @@ export const projects = [
     slug: 'plant-viability-cv-system',
     title: 'Computer Vision Plant Health & Inventory Tracking',
     thumbnail: { variant: 'vision', label: 'Tray vision', tone: 'university' },
-    eyebrow: 'Computer Vision + Full-Stack ML',
+    eyebrow: 'Computer Vision + Full-Stack ML | IEEE SMC 2026',
     source: 'university',
-    category: 'Capstone Project',
+    category: 'Capstone Project | IEEE SMC 2026',
   
     summary:
       'An end-to-end computer vision system for estimating seedling tray viability from mobile-captured nursery images using tray segmentation, grid recovery and per-cell occupancy classification.',
@@ -72,8 +72,9 @@ export const projects = [
     metrics: ['96.74% cell validity accuracy', '6.01% point tray viability MAE', '1.65 s median inference time'],
     links: [
       {
-        label: 'Read Paper',
-        href: 'https://www-old.cs.utah.edu/docs/techreports/2026/UUCS-26-002.pdf',
+        label: 'IEEE SMC 2026 Paper',
+        // href: 'https://www-old.cs.utah.edu/docs/techreports/2026/UUCS-26-002.pdf',
+        href: 'https://ieeexplore.ieee.org/document/11789121',
         type: 'paper'
       },
       {

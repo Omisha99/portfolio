@@ -71,7 +71,8 @@ export default function Sidebar() {
           </li>
           <li>
             <a
-              href="https://drive.google.com/file/d/1KvstXP2beLIyj9ptbu7pVHbAdSxfWuVP/view?usp=sharing"
+              // href="https://drive.google.com/file/d/1KvstXP2beLIyj9ptbu7pVHbAdSxfWuVP/view?usp=sharing"
+              href="https://drive.google.com/file/d/1kFI5Glr9WvWHRXv8aVGev_D5cE6oSxLi/view?usp=sharing"
               title="Resume"
               target="_blank"
               rel="noopener noreferrer"
